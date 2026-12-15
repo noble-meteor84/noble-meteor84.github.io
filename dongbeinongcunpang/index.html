@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东北农村胖老娘们_乡村生活纪实_东北风土人情故事</title>
+<meta name="description" content="东北农村胖老娘们品牌官网，记录黑土地上的乡村生活、火炕灶台、酸菜炖菜与热乎劲儿，讲述东北农村女性勤劳乐观的生活故事与风土人情。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#c0392b;
+    --brand-dark:#8e2620;
+    --brand-soft:#f6e3de;
+    --accent:#e8a33d;
+    --ink:#2a2422;
+    --ink-soft:#5c534f;
+    --paper:#fdf8f4;
+    --paper-2:#f5ece5;
+    --line:#e6d8ce;
+    --ok:#2f7d54;
+    --radius:14px;
+    --shadow:0 10px 28px rgba(142,38,32,.10);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+  h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+  h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+  h3{font-size:clamp(1.05rem,1.9vw,1.25rem)}
+  p{margin:0 0 1em}
+  ul{margin:0 0 1em;padding-left:1.2em}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0}
+  .skip:focus{left:0}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(253,248,244,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:16px;padding:12px 20px;max-width:var(--maxw);margin:0 auto;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--brand-dark);font-size:1.05rem;letter-spacing:.02em}
+  .logo .mark{
+    width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;line-height:1.05;text-align:center;
+  }
+  .logo small{display:block;font-weight:500;font-size:.68rem;color:var(--ink-soft);letter-spacing:.12em}
+  .nav-toggle{
+    margin-left:auto;display:none;background:var(--paper-2);border:1px solid var(--line);
+    color:var(--ink);padding:9px 14px;border-radius:10px;font-size:.9rem;cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .main-nav{margin-left:auto}
+  .main-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  .main-nav a{
+    display:block;padding:8px 12px;border-radius:9px;color:var(--ink-soft);
+    font-size:.92rem;font-weight:600;transition:background .2s,color .2s;
+  }
+  .main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;outline:none}
+  .main-nav a.is-active{background:var(--brand);color:#fff}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(100deg,rgba(42,20,18,.82),rgba(142,38,32,.55)),
+      url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  }
+  .hero-inner{max-width:var(--maxw);margin:0 auto;padding:clamp(48px,9vw,96px) 20px;position:relative;z-index:2}
+  .hero .tag{
+    display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);
+    padding:5px 14px;border-radius:999px;font-size:.8rem;letter-spacing:.14em;margin-bottom:18px;
+  }
+  .hero h1{color:#fff;max-width:20em;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+  .hero p.lead{max-width:44em;color:#f7ece7;font-size:clamp(.98rem,1.7vw,1.1rem)}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .btn{
+    display:inline-block;padding:11px 22px;border-radius:999px;font-weight:700;font-size:.95rem;
+    border:1.5px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn-primary{background:var(--accent);color:#3b2205;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+  .btn-primary:hover{transform:translateY(-2px);background:#f0b155;text-decoration:none}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+  .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(42px,7vw,76px) 0}
+  .sec-head{max-width:46em;margin-bottom:34px}
+  .sec-head .kicker{
+    display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.2em;
+    color:var(--brand);text-transform:uppercase;margin-bottom:10px;
+  }
+  .sec-head h2{color:var(--ink)}
+  .sec-head p{color:var(--ink-soft);margin-bottom:0}
+  .alt{background:var(--paper-2)}
+
+  .grid{display:grid;gap:22px}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(4,1fr)}
+
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 2px 10px rgba(142,38,32,.05);
+    display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#dcc3b8}
+  .card:focus-within{box-shadow:0 0 0 3px var(--accent)}
+  .card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--paper-2)}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .thumb img{transform:scale(1.05)}
+  .card-body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+  .card-body h3{margin-bottom:.45em}
+  .card-body p{color:var(--ink-soft);font-size:.93rem;margin-bottom:1em}
+  .card-meta{margin-top:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.8rem;color:#8a7b74}
+  .chip{
+    display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+    font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.04em;
+  }
+
+  /* story split */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:4/3}
+  .split .copy p:last-child{margin-bottom:0}
+
+  /* facts */
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+  .fact{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;text-align:center}
+  .fact .num{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;color:var(--brand);line-height:1.1}
+  .fact .lbl{font-size:.85rem;color:var(--ink-soft);margin-top:6px}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center}
+  .filter-bar button{
+    background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+    padding:8px 16px;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+    transition:all .18s;
+  }
+  .filter-bar button:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .filter-bar button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .filter-bar button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .search-box{display:flex;gap:8px;flex:1;min-width:220px;max-width:340px;margin-left:auto}
+  .search-box input{
+    flex:1;padding:9px 14px;border-radius:999px;border:1px solid var(--line);
+    font-size:.9rem;background:#fff;color:var(--ink);font-family:inherit;
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(192,57,43,.14)}
+  .no-result{display:none;padding:26px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+  .no-result.show{display:block}
+
+  /* article list */
+  .list-item{display:flex;gap:22px;padding:24px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+  .list-item:last-child{border-bottom:0}
+  .list-item .li-thumb{flex:0 0 30%;max-width:230px;aspect-ratio:4/3;border-radius:12px;overflow:hidden}
+  .list-item .li-thumb img{width:100%;height:100%;object-fit:cover}
+  .list-item h3{margin-bottom:.35em}
+  .list-item p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.8em}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .act{
+    display:inline-flex;align-items:center;gap:6px;background:var(--paper-2);border:1px solid var(--line);
+    color:var(--ink-soft);padding:6px 13px;border-radius:999px;font-size:.82rem;font-weight:600;cursor:pointer;
+    transition:all .18s;font-family:inherit;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-dark);background:#fff}
+  .act:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .act[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .act.saved{background:var(--ok);border-color:var(--ok);color:#fff}
+
+  /* faq */
+  .faq{max-width:56em}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:18px 20px;font-size:1rem;font-weight:700;
+    color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;font-family:inherit;
+  }
+  .faq-q:hover{color:var(--brand-dark)}
+  .faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+  .faq-q .ico{flex:0 0 auto;color:var(--brand);font-size:1.2rem;transition:transform .25s}
+  .faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faq-a .inner{padding:0 20px 18px;color:var(--ink-soft);font-size:.94rem}
+
+  /* newsletter / cta */
+  .cta-band{
+    background:linear-gradient(120deg,var(--brand-dark),var(--brand) 70%,#d5563f);
+    color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(30px,5vw,54px);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;
+  }
+  .cta-band h2{color:#fff;margin-bottom:.35em}
+  .cta-band p{color:#fbe9e4;margin-bottom:0}
+  .cta-form{display:flex;flex-direction:column;gap:10px}
+  .cta-form input{
+    padding:12px 16px;border-radius:12px;border:0;font-size:.95rem;font-family:inherit;color:var(--ink);
+  }
+  .cta-form input:focus{outline:3px solid var(--accent)}
+  .cta-form .btn-primary{width:100%;background:#fff;color:var(--brand-dark)}
+  .cta-form .btn-primary:hover{background:#fff4ef}
+  .form-note{font-size:.78rem;color:#f6d8d1;margin:0}
+
+  /* footer */
+  .site-footer{background:#2a1614;color:#e8d9d3;padding:clamp(40px,6vw,64px) 0 26px;margin-top:20px}
+  .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+  .site-footer p, .site-footer li{color:#c8b2ab;font-size:.9rem}
+  .site-footer ul{list-style:none;padding:0;margin:0}
+  .site-footer li{margin-bottom:9px}
+  .site-footer a{color:#e8d9d3}
+  .site-footer a:hover{color:#fff}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:20px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#a99189;
+  }
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,24px);
+    background:#2a1614;color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+    box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(142,38,32,.35);opacity:0;pointer-events:none;transition:all .25s;z-index:150;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+  #toTop:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .grid-4{grid-template-columns:repeat(2,1fr)}
+    .facts{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .cta-band{grid-template-columns:1fr}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block}
+    .main-nav{display:none;flex-basis:100%;margin-left:0}
+    .main-nav.open{display:block}
+    .main-nav ul{flex-direction:column;gap:2px;padding-top:8px}
+    .main-nav a{padding:11px 14px}
+    .split{grid-template-columns:1fr}
+    .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+    .list-item{flex-direction:column;gap:14px}
+    .list-item .li-thumb{max-width:100%;width:100%}
+    .search-box{margin-left:0;max-width:100%}
+    .footer-grid{grid-template-columns:1fr}
+    .facts{grid-template-columns:1fr 1fr}
+    .hero-inner{padding-top:52px;padding-bottom:56px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="东北农村胖老娘们 首页">
+      <span class="mark" aria-hidden="true">东北<br>胖娘</span>
+      <span>东北农村胖老娘们<small>黑土地上的热乎日子</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#life">生活志</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#food">灶台味道</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <span class="tag">东北农村 · 乡村生活纪实</span>
+      <h1 id="hero-title">东北农村胖老娘们，把日子过得热气腾腾</h1>
+      <p class="lead">从火炕头的家常嗑，到灶台边的一锅酸菜炖粉条；从院里的玉米栈子，到炕梢上的花被面。我们记录东北农村胖老娘们最真实、最敞亮、最有人情味的生活，也记录这片黑土地上不肯将就的劲头。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#stories">看看她们的故事</a>
+        <a class="btn btn-ghost" href="#life">走进乡村生活志</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="split">
+        <div class="copy">
+          <div class="sec-head">
+            <span class="kicker">关于我们</span>
+            <h2 id="about-title">一群把家撑起来的东北农村胖老娘们</h2>
+          </div>
+          <p>在东北农村，提起“胖老娘们”这三个字，多半不是嫌弃，而是透着亲。谁家媳妇身板结实、嗓门亮堂、手脚麻利，能一边看着灶上的锅，一边把院里的事安排得明明白白，乡亲们就爱这么叫。这称呼里有一份认可：能干活、能扛事、能张罗，日子再紧巴也能过出热乎气。</p>
+          <p>东北农村胖老娘们身上有股共同的劲儿。冬天零下二三十度，照样早起烧炕、剁酸菜、喂鸡鸭；春天化冻，扛着镐头下地，翻土、下种、扣地膜，一样不落；秋天收玉米，掰棒子、装袋、码栈子，一天下来脸晒得通红，回家还能给一家人擀一锅面条。她们不大会说漂亮话，可谁家有个大事小情，第一个到场的准是她们。</p>
+          <p>我们把镜头和文字对准这些普通又不普通的东北农村胖老娘们，记录她们的忙活、她们的拿手菜、她们和邻里之间的来往，也记录她们对好日子的盼头。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1000&q=70" alt="东北农村院落里晾晒的玉米与远处的田野" loading="lazy" width="1000" height="750">
+      </div>
+
+      <div class="facts" aria-label="内容数据概览">
+        <div class="fact"><div class="num">120+</div><div class="lbl">记录乡村女性故事</div></div>
+        <div class="fact"><div class="num">38</div><div class="lbl">道东北灶台家常菜</div></div>
+        <div class="fact"><div class="num">6</div><div class="lbl">走访乡镇与村屯</div></div>
+        <div class="fact"><div class="num">12年</div><div class="lbl">持续记录乡村生活</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFE -->
+  <section id="life" class="alt" aria-labelledby="life-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">生活志</span>
+        <h2 id="life-title">东北农村胖老娘们的一天，从炕头开始</h2>
+        <p>春夏秋冬各有各的忙。我们把她们的日子分成几个切面，看看东北农村的生活是怎么一天天过起来的。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=800&q=70" alt="冬日东北农村清晨的雪地与屋顶炊烟" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="chip">冬日</span>
+            <h3>天不亮就烧炕的早晨</h3>
+            <p>东北的冬天，火炕是一家的心口。胖老娘们四五点就起来，往灶膛里塞苞米秸，把炕烧得烫手，再喊孩子起床。外头冷得能冻裂缸，屋里头却暖和得能穿单衣。</p>
+            <div class="card-meta"><span>生活志 · 冬</span><span>阅读 2.1 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=70" alt="东北春天翻耕后的黑土地与田垄" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="chip">春耕</span>
+            <h3>化冻后头一镐下地</h3>
+            <p>春风一起，黑土地就要醒了。她们挽起袖子下地翻土，手上全是老茧，嘴里还哼着小调。种苞米、栽土豆、育秧苗，东北农村胖老娘们干起农活来一点不含糊。</p>
+            <div class="card-meta"><span>生活志 · 春</span><span>阅读 1.7 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=70" alt="夏日农家院里的菜园与绿色蔬菜" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="chip">夏日</span>
+            <h3>菜园子里摘一筐新鲜</h3>
+            <p>黄瓜、豆角、茄子、辣椒，房前屋后的小菜园就是她们的宝贝。天热了在院里支张桌子，蘸酱菜配大碴粥，一家人吃得满头是汗，那叫一个舒坦。</p>
+            <div class="card-meta"><span>生活志 · 夏</span><span>阅读 1.4 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=800&q=70" alt="秋季收获的玉米堆与农家院场景" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="chip">秋收</span>
+            <h3>掰苞米掰到手发亮</h3>
+            <p>秋收是一年最累也最甜的时节。东北农村胖老娘们天天下地掰苞米，回来还得码栈子、晒粮食。院里金黄一片，看着就踏实，那是全家一年的指望。</p>
+            <div class="card-meta"><span>生活志 · 秋</span><span>阅读 2.6 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=70" alt="东北农家屋内的火炕与花被面" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="chip">家常</span>
+            <h3>炕梢上的针线活儿</h3>
+            <p>忙完一天，她们盘腿坐在炕梢上缝缝补补，絮棉裤、纳鞋底、改旧衣裳。东北农村胖老娘们的手巧，一件穿不成的旧衣服，到她手里又能变出新模样。</p>
+            <div class="card-meta"><span>生活志 · 家</span><span>阅读 1.1 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=800&q=70" alt="农村院里的鸡鸭家禽与栅栏" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="chip">院里的活</span>
+            <h3>鸡鸭鹅狗都得照顾到</h3>
+            <p>院里养着鸡鸭鹅，还得看顾一条看家狗。喂食、捡蛋、扫院子，这些零碎活儿看着不起眼，却是东北农村胖老娘们过日子的一部分，一天也离不了。</p>
+            <div class="card-meta"><span>生活志 · 院</span><span>阅读 9.8 千</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">人物故事</span>
+        <h2 id="stories-title">听东北农村胖老娘们唠唠自己的事</h2>
+        <p>每个人背后都有一本过日子的账。下面这些故事来自村屯走访，记录她们的忙碌、心愿和那点子不服输的倔劲。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按主题筛选故事">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="农活" aria-pressed="false">农活</button>
+        <button type="button" data-filter="灶台" aria-pressed="false">灶台</button>
+        <button type="button" data-filter="家庭" aria-pressed="false">家庭</button>
+        <button type="button" data-filter="邻里" aria-pressed="false">邻里</button>
+        <div class="search-box">
+          <input type="search" id="storySearch" placeholder="搜索故事关键词，如 酸菜" aria-label="搜索故事">
+        </div>
+      </div>
+
+      <div id="storyList">
+        <article class="list-item" data-tags="农活 家庭">
+          <div class="li-thumb"><img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=600&q=70" alt="东北农村妇女在田里劳作" loading="lazy" width="600" height="450"></div>
+          <div>
+            <h3>王大姐：一个人侍弄二十亩苞米地</h3>
+            <p>王大姐五十出头，身板厚实，嗓门能传半条街。男人常年在外打零工，家里二十亩苞米地多半靠她一个人张罗。春天播种、夏天铲地、秋天掰棒子，她把农活安排得滴水不漏。她说，东北农村胖老娘们不怕累，就怕闲着，“一闲下来心里就空落落的”。</p>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="like-count">128</span> 赞</button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-title="王大姐：一个人侍弄二十亩苞米地">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tags="灶台 家庭">
+          <div class="li-thumb"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=600&q=70" alt="灶台上炖着的东北酸菜炖粉条" loading="lazy" width="600" height="450"></div>
+          <div>
+            <h3>李婶的酸菜缸，一腌就是三十年</h3>
+            <p>李婶家院里那口大缸，是她的“传家宝”。每年秋后腌酸菜，她挑白菜、码缸、压石头，一步都不肯省。邻居都爱来她家讨酸菜，她从不小气。一锅酸菜炖粉条端上桌，热气腾腾，孩子能多吃两碗饭。李婶说，东北农村胖老娘们过日子，讲究的就是个“热乎”。</p>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="like-count">96</span> 赞</button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-title="李婶的酸菜缸，一腌就是三十年">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tags="邻里 家庭">
+          <div class="li-thumb"><img src="https://images.unsplash.com/photo-1543269664-56d93c1b41a6?auto=format&fit=crop&w=600&q=70" alt="东北农村邻里在院子里一起包饺子" loading="lazy" width="600" height="450"></div>
+          <div>
+            <h3>谁家有事都到场的“热心肠”张嫂</h3>
+            <p>张嫂是村里出了名的热心肠。谁家办喜事、谁家老人住院，她准第一个到场帮忙张罗。包饺子、端菜、招呼客人，忙前忙后不图啥。她说，东北农村胖老娘们讲究人情往来，今天你帮我，明天我帮你，日子才过得踏实。</p>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="like-count">154</span> 赞</button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-title="谁家有事都到场的“热心肠”张嫂">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tags="灶台">
+          <div class="li-thumb"><img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=600&q=70" alt="东北大铁锅里炖着的家常菜" loading="lazy" width="600" height="450"></div>
+          <div>
+            <h3>赵阿姨的大铁锅，能炖下一家人的念想</h3>
+            <p>赵阿姨家的灶台用了几十年，大铁锅被烟火熏得发亮。炖小鸡、炖大鹅、炖排骨，逢年过节这一锅就是全家的中心。她最拿手的是铁锅炖大鹅，贴一圈苞米面饼子，一家人围着锅吃得直冒汗。她说，外头饭馆再讲究，也比不上家里这口锅。</p>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="like-count">87</span> 赞</button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-title="赵阿姨的大铁锅，能炖下一家人的念想">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tags="农活 邻里">
+          <div class="li-thumb"><img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=600&q=70" alt="秋收后码放整齐的苞米栈子" loading="lazy" width="600" height="450"></div>
+          <div>
+            <h3>秋收互助组：你帮我掰，我帮你拉</h3>
+            <p>到了秋收，村里自发组织互助组。几家的东北农村胖老娘们凑一块儿，今天在你家地里掰苞米，明天去我家码栈子，男人负责开三轮往家拉。人多手快，活儿干得利索，饭桌上也热闹。这种换工互助的老规矩，在这片黑土地上一直没断过。</p>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="like-count">73</span> 赞</button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-title="秋收互助组：你帮我掰，我帮你拉">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到相关的故事，换个关键词试试，比如“苞米”“酸菜”。</p>
+    </div>
+  </section>
+
+  <!-- FOOD -->
+  <section id="food" class="alt" aria-labelledby="food-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">灶台味道</span>
+        <h2 id="food-title">东北农村胖老娘们的拿手菜</h2>
+        <p>灶台一烧起来，屋里的味道就活了。这些家常菜不一定上得了席面，却是东北农村过日子最实在的滋味。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=70" alt="热气腾腾的酸菜炖粉条与猪肉" loading="lazy" width="900" height="560"></div>
+          <div class="card-body">
+            <h3>酸菜炖粉条：冬天里的一口暖</h3>
+            <p>腌好的酸菜切丝，五花肉下锅煸出油，添水、下粉条，小火咕嘟着。东北农村胖老娘们做这道菜从不看表，全凭手感和经验。炖到粉条透亮、酸菜软烂，盛一大碗端上炕桌，一口下去从嗓子暖到胃里。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=70" alt="东北农家大碴粥与咸菜" loading="lazy" width="900" height="560"></div>
+          <div class="card-body">
+            <h3>大碴粥配咸菜：最朴实的早饭</h3>
+            <p>苞米碴子提前泡上，早上慢慢熬成一锅黏稠的大碴粥，配一碟自家腌的咸菜疙瘩，再来几个贴饼子。东北农村的早饭不讲究，却顶饱顶劲，吃完下地干活一点不含糊。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=900&q=70" alt="铁锅里炖着大鹅与苞米面饼子" loading="lazy" width="900" height="560"></div>
+          <div class="card-body">
+            <h3>铁锅炖大鹅：逢年过节的硬菜</h3>
+            <p>大鹅剁块下锅，配上土豆、宽粉，沿着锅边贴一圈苞米面饼子，盖上锅盖慢慢焖。等饼子底儿焦黄、鹅肉酥烂，一家人围着锅你一筷我一筷，那才叫热闹。东北农村胖老娘们说，这锅菜吃的就是个团圆劲儿。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=70" alt="院子里刚摘的新鲜蔬菜蘸酱菜" loading="lazy" width="900" height="560"></div>
+          <div class="card-body">
+            <h3>蘸酱菜：院里摘的才够鲜</h3>
+            <p>小葱、黄瓜、生菜、水萝卜，从菜园子现摘现洗，蘸上自家下的黄豆酱，脆生生、水灵灵。夏天傍晚在院里支个小桌，一家人边吃边唠，凉快又舒坦。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faq-title">关于东北农村胖老娘们，你可能想知道的</h2>
+        <p>我们整理了读者最常问的几个问题，帮你更了解这群人和她们的生活。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">“胖老娘们”这个称呼是不尊重吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="inner">在东北农村的语境里，这个称呼更多是带着亲近的打趣，形容的是身板结实、能干利索、能张罗事的女性。它不完全是外貌描述，更像一种乡土社会的认可。当然，语气和场合很重要，我们记录时也始终保持尊重。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">东北农村的冬天真的那么冷吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="inner">东北部分地区冬季最低气温能到零下三十度左右，屋外滴水成冰。但屋里靠火炕和火墙取暖，往往很暖和。东北农村胖老娘们对冷的应对很有经验：厚棉裤、棉鞋、棉帽子，出门前还得把炕烧足了。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">酸菜是怎么腌的，为什么这么受欢迎？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="inner">秋后选大白菜，晾晒、码缸、撒盐、压石头，加水密封，在低温里慢慢发酵一个月左右。酸菜耐存放，冬天蔬菜少的时候特别顶用，炖粉条、炖肉、炒菜都离不了，是东北农村过冬的重要储备。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">你们的内容是怎么来的？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="inner">内容来自村屯走访、与当地东北农村胖老娘们的日常交流，以及长期对乡村生活的观察记录。我们希望把这些平凡而真实的过日子片段留下来，让更多人看到黑土地上的生活质感。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">把你家的热乎故事讲给我们听</h2>
+          <p>如果你也是东北农村长大的人，或者身边就有这样一位胖老娘们，欢迎把她的故事、拿手菜、过日子的智慧告诉我们。留下联系方式，我们会主动联系你。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <input type="text" id="joinName" placeholder="怎么称呼你" aria-label="怎么称呼你" required>
+          <input type="email" id="joinMail" placeholder="你的邮箱" aria-label="你的邮箱" required>
+          <button class="btn btn-primary" type="submit">提交故事线索</button>
+          <p class="form-note">提交后我们会在三个工作日内与你联系。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>东北农村胖老娘们</h3>
+        <p>记录黑土地上东北农村女性的日常生活、拿手灶台菜与人情往来，把平凡日子里那股热乎劲儿留下来。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#life">生活志</a></li>
+          <li><a href="#stories">人物故事</a></li>
+          <li><a href="#food">灶台味道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">故事线索</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@dongbeinongcun.example</li>
+          <li>内容合作：合作邮箱同左侧</li>
+          <li>更新于 2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 东北农村胖老娘们 · 保留所有权利</span>
+      <span>关键词：东北农村胖老娘们 · 乡村生活 · 东北风土人情</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"东北农村胖老娘们",
+  "url":"https://dongbeinongcun.example/",
+  "description":"记录东北农村女性的乡村生活、灶台家常菜与人情故事，展现黑土地上的风土人情。",
+  "inLanguage":"zh-CN",
+  "about":["东北农村","乡村生活","东北风土人情"],
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://dongbeinongcun.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded','false');
+          toggle.textContent = '菜单 ☰';
+        }
+        nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+        a.classList.add('is-active');
+      });
+    });
+  }
+
+  /* 标签筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-bar button[data-filter]');
+  var storyItems = Array.prototype.slice.call(document.querySelectorAll('#storyList .list-item'));
+  var searchInput = document.getElementById('storySearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    storyItems.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var text = item.textContent.toLowerCase();
+      var okTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var okSearch = !q || text.indexOf(q) !== -1;
+      var visible = okTag && okSearch;
+      item.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(noResult) noResult.classList.toggle('show', shown === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentFilter = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = countEl ? parseInt(countEl.textContent, 10) || 0 : 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML = '♡ <span class="like-count">' + Math.max(0, n - 1) + '</span> 赞';
+        toast('已取消点赞');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML = '♥ <span class="like-count">' + (n + 1) + '</span> 赞';
+        toast('感谢点赞，故事更有温度');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      toast(saved ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '东北农村胖老娘们';
+      var link = window.location.href.split('#')[0] + '#' + encodeURIComponent(title);
+      function done(){
+        btn.textContent = '✓ 已复制';
+        toast('链接已复制，快分享给朋友吧');
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          fallbackCopy(link); done();
+        });
+      } else {
+        fallbackCopy(link); done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e) {}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var ico = btn.querySelector('.ico');
+      if(ico) ico.textContent = expanded ? '＋' : '＋';
+      if(!panel) return;
+      if(expanded){
+        panel.style.maxHeight = null;
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('joinForm');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('joinName');
+      var mail = document.getElementById('joinMail');
+      if(!name.value.trim()){
+        toast('请先留下你的称呼');
+        name.focus();
+        return;
+      }
+      if(!mail.value.trim() || mail.value.indexOf('@') === -1){
+        toast('请填写有效的邮箱');
+        mail.focus();
+        return;
+      }
+      toast('故事线索已收到，我们会尽快联系你');
+      form.reset();
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
