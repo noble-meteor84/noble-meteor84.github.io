@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青丹影视_影视制作与内容发行_青丹影视品牌官网</title>
+<meta name="description" content="青丹影视专注电影与剧集内容制作、影视发行与IP孵化，提供从剧本开发到后期制作的全流程服务，打造有温度的华语影视作品。">
+<meta name="keywords" content="青丹影视,影视制作,内容发行,影视IP孵化,华语影视">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-deep:#134c49;
+  --brand-light:#2f9d95;
+  --accent:#d98c4a;
+  --ink:#16262b;
+  --ink-soft:#4a5f66;
+  --paper:#f3f7f6;
+  --card:#ffffff;
+  --line:#d8e4e2;
+  --shadow:0 10px 30px rgba(19,76,73,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+section{padding:64px 0}
+h1,h2,h3{line-height:1.35;font-weight:700}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-deep)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-light);
+  font-weight:600;margin-bottom:10px;text-transform:uppercase;
+}
+.lead{color:var(--ink-soft);max-width:760px}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(243,247,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-size:1.3rem;font-weight:800;color:var(--brand-deep);letter-spacing:.04em;display:flex;align-items:center;gap:8px}
+.logo span{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:26px;font-size:.95rem}
+.nav-links a{color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-color:var(--accent);outline:none}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:9px 18px;border-radius:999px;border:1px solid transparent;
+  font-size:.92rem;font-weight:600;cursor:pointer;transition:transform .18s,background .2s,color .2s,border-color .2s;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep)}
+.btn-ghost{background:transparent;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-light);color:var(--brand)}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);margin:4px 0;transition:.25s}
+.menu-toggle.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle.open span:nth-child(2){opacity:0}
+.menu-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;padding:0;overflow:hidden;
+  background:linear-gradient(120deg,#0d3b39 0%,#1f6f6b 55%,#2f9d95 100%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;
+  padding:72px 0 84px;
+}
+.hero h1{font-size:clamp(1.8rem,4vw,2.9rem);letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:#ffd9b0}
+.hero p{margin-top:16px;color:#d6ecea;max-width:520px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-tags span{
+  font-size:.82rem;padding:6px 14px;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-cta .btn-ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:22px 18px 16px;
+  background:linear-gradient(to top,rgba(6,30,29,.85),transparent);
+  font-size:.85rem;color:#d6ecea;
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:32px;margin-top:34px}
+.hero-stats b{display:block;font-size:1.6rem;color:#ffd9b0}
+.hero-stats small{color:#c3e2df;font-size:.82rem}
+
+/* ---------- filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:14px 18px;box-shadow:var(--shadow);margin-top:-34px;position:relative;z-index:10;
+}
+.search-box{display:flex;align-items:center;gap:8px;flex:1 1 260px}
+.search-box input{
+  flex:1;padding:10px 14px;border:1px solid var(--line);border-radius:999px;
+  font-family:inherit;font-size:.92rem;background:var(--paper);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-light);outline-offset:1px;background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-hint{font-size:.85rem;color:var(--ink-soft);width:100%}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-meta{font-size:.78rem;color:var(--brand-light);letter-spacing:.06em;font-weight:600}
+.card-body h3{color:var(--brand-deep)}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px}
+.tag{font-size:.75rem;padding:3px 10px;border-radius:6px;background:#e6f2f0;color:var(--brand-deep)}
+.icon-btn{
+  border:1px solid var(--line);background:transparent;border-radius:999px;
+  padding:6px 12px;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.icon-btn.liked{color:#fff;background:var(--accent);border-color:var(--accent)}
+.icon-btn.saved{color:#fff;background:var(--brand);border-color:var(--brand)}
+.hidden{display:none!important}
+
+/* ---------- about / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.fact-list{display:grid;gap:14px;margin-top:22px}
+.fact{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.fact i{
+  flex:none;width:34px;height:34px;border-radius:10px;background:#e6f2f0;color:var(--brand);
+  display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.9rem;
+}
+.fact b{display:block;color:var(--brand-deep);font-size:.95rem}
+.fact small{color:var(--ink-soft);font-size:.85rem}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;margin-top:36px;padding-left:26px;border-left:2px dashed var(--line)}
+.tl-item{position:relative;padding:0 0 28px 22px}
+.tl-item::before{
+  content:"";position:absolute;left:-33px;top:6px;width:14px;height:14px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--paper);box-shadow:0 0 0 2px var(--accent);
+}
+.tl-item time{font-size:.8rem;color:var(--brand-light);font-weight:700;letter-spacing:.06em}
+.tl-item h3{margin:4px 0 6px;color:var(--brand-deep)}
+.tl-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- voices ---------- */
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:34px}
+.voice{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.voice p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.voice-person{display:flex;align-items:center;gap:12px}
+.voice-person img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.voice-person b{font-size:.92rem;color:var(--brand-deep);display:block}
+.voice-person small{font-size:.78rem;color:var(--ink-soft)}
+
+/* ---------- faq ---------- */
+.faq{max-width:860px;margin:34px auto 0;display:grid;gap:12px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 20px;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand-light);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 20px 18px;color:var(--ink-soft);font-size:.92rem}
+
+/* ---------- contact ---------- */
+.contact{background:linear-gradient(120deg,#134c49,#1f6f6b);color:#fff;border-radius:22px;padding:52px 32px;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#cfe8e5;max-width:620px;margin:14px auto 26px}
+.contact .btn-primary{background:var(--accent)}
+.contact .btn-primary:hover{background:#c47a3a}
+.contact-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+
+/* ---------- footer ---------- */
+footer{background:#0f2f2d;color:#a9c8c5;padding:52px 0 28px;margin-top:72px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+footer p,footer a{font-size:.88rem;color:#a9c8c5}
+footer a:hover{color:#ffd9b0}
+footer li{margin-bottom:8px}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.8rem;
+}
+
+/* ---------- toast / backtop ---------- */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand-deep)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:56px 0 72px}
+  .split{grid-template-columns:1fr;gap:28px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:var(--paper);
+    border-bottom:1px solid var(--line);flex-direction:column;gap:0;
+    padding:8px 4%;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 0;border-bottom:1px solid var(--line);border-left:none}
+  .menu-toggle{display:block}
+  .nav-actions .btn-ghost{display:none}
+  .hero-stats{gap:22px}
+  section{padding:48px 0}
+  .filter-bar{margin-top:-20px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span></span>青丹影视</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">关于青丹</a>
+      <a href="#works">作品中心</a>
+      <a href="#services">制作服务</a>
+      <a href="#news">行业观察</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">合作联系</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-ghost">商务合作</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="品牌介绍">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">QINGDAN FILMS &amp; TELEVISION</span>
+        <h1>青丹影视：让<em>好故事</em>被更多人看见</h1>
+        <p>从剧本开发、拍摄制作到内容发行与IP孵化，青丹影视以完整的影视工业链路，记录时代细节，讲好属于华语观众的故事。</p>
+        <div class="hero-tags">
+          <span>电影制作</span>
+          <span>剧集开发</span>
+          <span>影视发行</span>
+          <span>IP孵化</span>
+          <span>后期制作</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#works" class="btn btn-primary">浏览代表作</a>
+          <a href="#services" class="btn btn-ghost">了解制作能力</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>86+</b><small>已交付影视项目</small></div>
+          <div><b>12</b><small>年行业深耕</small></div>
+          <div><b>3.6亿</b><small>累计播放与票房触达</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="青丹影视制作团队在片场调试电影摄影机">
+        <figcaption>青丹影视片场工作照 · 摄制组正在进行光影调试与镜头调度</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FILTER + WORKS -->
+  <div class="wrap">
+    <div class="filter-bar" id="works">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索青丹影视的作品、类型或关键词" aria-label="搜索作品">
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="film">电影</button>
+        <button class="chip" data-cat="series">剧集</button>
+        <button class="chip" data-cat="doc">纪录</button>
+        <button class="chip" data-cat="ip">IP孵化</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共展示 6 部青丹影视代表作品</p>
+    </div>
+
+    <section style="padding-top:44px" aria-labelledby="worksTitle">
+      <span class="eyebrow">SELECTED WORKS</span>
+      <h2 id="worksTitle">青丹影视作品中心</h2>
+      <p class="lead" style="margin-top:10px">以现实主义题材为骨、以类型化表达为翼，青丹影视在电影、剧集与纪录内容之间持续探索，用影像回应真实生活。</p>
+
+      <div class="grid" id="workGrid" style="margin-top:30px">
+
+        <article class="card" data-cat="film" data-key="长夜将明 现实 电影 青丹影视">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="青丹影视现实题材电影《长夜将明》的影院银幕画面">
+          <div class="card-body">
+            <span class="card-meta">剧情长片 · 2025</span>
+            <h3>长夜将明</h3>
+            <p>一部关于旧城改造与家庭记忆的剧情长片，青丹影视负责全流程制作，以克制镜头呈现普通人的坚持与选择。</p>
+            <div class="card-foot">
+              <span class="tag">现实主义</span>
+              <button class="icon-btn like-btn" aria-label="喜欢长夜将明">♡ <span>328</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series" data-key="潮汐之间 都市 剧集 青丹影视">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="青丹影视都市剧集《潮汐之间》拍摄现场灯光布置">
+          <div class="card-body">
+            <span class="card-meta">都市剧集 · 2025</span>
+            <h3>潮汐之间</h3>
+            <p>十二集都市情感剧集，聚焦滨海小城三代影视从业者的职业选择与情感牵绊，青丹影视担纲联合出品与制作。</p>
+            <div class="card-foot">
+              <span class="tag">都市情感</span>
+              <button class="icon-btn like-btn" aria-label="喜欢潮汐之间">♡ <span>271</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-key="山海手艺人 纪录 非遗 青丹影视">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="青丹影视纪录作品《山海手艺人》记录的匠人工作场景">
+          <div class="card-body">
+            <span class="card-meta">纪录作品 · 2024</span>
+            <h3>山海手艺人</h3>
+            <p>六集人文纪录片，走访十二位传统手工艺者，记录技法与人情在时间中的流转，由青丹影视纪录工作室制作。</p>
+            <div class="card-foot">
+              <span class="tag">人文纪录</span>
+              <button class="icon-btn like-btn" aria-label="喜欢山海手艺人">♡ <span>412</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="film" data-key="十七楼的风 青春 电影 青丹影视">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="青丹影视青春题材电影《十七楼的风》城市天台场景">
+          <div class="card-body">
+            <span class="card-meta">青春电影 · 2024</span>
+            <h3>十七楼的风</h3>
+            <p>三个实习导演在旧写字楼里的夏天，既是青春故事，也是青丹影视青年导演扶持计划的成果之一。</p>
+            <div class="card-foot">
+              <span class="tag">青春成长</span>
+              <button class="icon-btn like-btn" aria-label="喜欢十七楼的风">♡ <span>196</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series" data-key="长安来信 古装 剧集 青丹影视">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="青丹影视古装剧集《长安来信》的取景地山水远景">
+          <div class="card-body">
+            <span class="card-meta">古装剧集 · 2023</span>
+            <h3>长安来信</h3>
+            <p>以邮驿为线索的古装群像剧，讲述一封信如何穿过风雪抵达人心。青丹影视提供美术与后期整线支持。</p>
+            <div class="card-foot">
+              <span class="tag">古装群像</span>
+              <button class="icon-btn like-btn" aria-label="喜欢长安来信">♡ <span>503</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ip" data-key="青年导演扶持计划 IP孵化 青丹影视">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="青丹影视青年导演扶持计划的剧本围读现场">
+          <div class="card-body">
+            <span class="card-meta">IP孵化 · 持续进行</span>
+            <h3>青年导演扶持计划</h3>
+            <p>青丹影视每年开放五个名额，为青年创作者提供剧本顾问、拍摄资源与发行渠道，让第一部长片不再遥远。</p>
+            <div class="card-foot">
+              <span class="tag">人才孵化</span>
+              <button class="icon-btn like-btn" aria-label="喜欢青年导演扶持计划">♡ <span>647</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" class="hidden" style="color:var(--ink-soft);margin-top:24px;font-size:.92rem">没有找到匹配的青丹影视作品，换个关键词试试。</p>
+    </section>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=900&q=70" alt="青丹影视内容团队在会议室讨论剧本分镜">
+      </figure>
+      <div>
+        <span class="eyebrow">ABOUT QINGDAN</span>
+        <h2 id="aboutTitle">青丹影视是一家怎样的内容公司</h2>
+        <p class="lead" style="margin-top:12px">青丹影视成立于2014年，总部位于杭州，在北京与成都设有创作基地。公司以电影与剧集制作为核心，同时覆盖纪录片、短视频内容与影视IP孵化，形成了从策划、开发到制作、发行的完整链条。</p>
+        <div class="fact-list">
+          <div class="fact"><i>01</i><div><b>全链路制作能力</b><small>剧本开发、摄制管理、后期调色与声音设计均由青丹影视自有团队完成。</small></div></div>
+          <div class="fact"><i>02</i><div><b>稳定的创作方法论</b><small>每个项目经历六轮剧本围读与三次观众试映，确保故事扎实、情感可信。</small></div></div>
+          <div class="fact"><i>03</i><div><b>开放的合作网络</b><small>与多家平台、院线及海外发行机构保持长期合作，让作品抵达更远的观众。</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="servicesTitle" style="background:#e9f2f0">
+    <div class="wrap">
+      <span class="eyebrow">WHAT WE DO</span>
+      <h2 id="servicesTitle">青丹影视的四大制作服务</h2>
+      <p class="lead" style="margin-top:10px">无论是原创内容还是品牌定制影像，青丹影视都以工业化流程与创作者的敏感度并重，保证每一个环节可追溯、可交付。</p>
+      <div class="grid" style="margin-top:32px">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="青丹影视剧本开发阶段的文字稿与分镜草图">
+          <div class="card-body">
+            <h3>剧本开发与策划</h3>
+            <p>从人物小传、故事大纲到分集剧本，青丹影视的编剧与策划团队提供结构诊断与多轮打磨，降低项目前期的不确定性。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="青丹影视摄制现场的电影摄影机与灯光设备">
+          <div class="card-body">
+            <h3>影视摄制管理</h3>
+            <p>覆盖前期勘景、演员统筹、现场拍摄与安全管理，青丹影视以标准化制片手册保障进度与预算的双重可控。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="青丹影视后期机房中的调色与剪辑工作台">
+          <div class="card-body">
+            <h3>后期与声音设计</h3>
+            <p>剪辑、调色、视效与声音设计一体化推进，青丹影视后期中心配备符合影院标准的审片环境，让细节经得起大银幕检验。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="青丹影视发行团队与影院的合作洽谈场景">
+          <div class="card-body">
+            <h3>发行与IP运营</h3>
+            <p>院线、平台与海外渠道协同排布，同时为优质内容提供衍生开发与版权运营支持，延长作品的生命周期。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <span class="eyebrow">INDUSTRY NOTES</span>
+      <h2 id="newsTitle">青丹影视行业观察与项目动态</h2>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2026 / 11</time>
+          <h3>青丹影视完成新片《冬青信笺》拍摄</h3>
+          <p>该片历时五十八天拍摄，横跨三座城市取景，目前进入后期剪辑阶段。青丹影视表示将以更朴素的镜头语言呈现一段跨越二十年的家庭关系。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 / 09</time>
+          <h3>青丹影视纪录工作室启动“手艺人第二季”</h3>
+          <p>在第一季取得良好口碑后，青丹影视将继续走访更多地区的传统工艺现场，新增口述史采集与影像修复环节。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 / 06</time>
+          <h3>青年导演扶持计划公布第五期入选名单</h3>
+          <p>青丹影视从四百余份项目中遴选五个提案，提供开发资金与制作指导，其中两部短片已完成初剪，计划于明年春季展映。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 / 03</time>
+          <h3>青丹影视与多家平台达成内容合作</h3>
+          <p>双方将在现实题材剧集与纪录内容方向展开合作，青丹影视负责原创开发与制作执行，首批项目预计于年内开机。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section aria-labelledby="voicesTitle" style="background:#e9f2f0">
+    <div class="wrap">
+      <span class="eyebrow">VOICES</span>
+      <h2 id="voicesTitle">合作者眼中的青丹影视</h2>
+      <div class="voice-grid">
+        <blockquote class="voice">
+          <p>“青丹影视在剧本阶段愿意花时间，这种耐心在行业里并不多见。他们的围读会不是形式，而是真的在解决问题。”</p>
+          <div class="voice-person">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=60" alt="与青丹影视合作的编剧周慕言">
+            <div><b>周慕言</b><small>合作编剧 · 《长夜将明》</small></div>
+          </div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>“从勘景到杀青，青丹影视的制片节奏很稳。预算表可以细化到每一天，这让创作团队能把注意力放回内容本身。”</p>
+          <div class="voice-person">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=60" alt="与青丹影视合作的导演林知夏">
+            <div><b>林知夏</b><small>合作导演 · 《潮汐之间》</small></div>
+          </div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>“纪录项目尤其考验团队耐心。青丹影视的摄制组会在村子里住上一个月，只为等一个合适的清晨光线。”</p>
+          <div class="voice-person">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=100&q=60" alt="与青丹影视合作的纪录片摄影指导陈则">
+            <div><b>陈则</b><small>摄影指导 · 《山海手艺人》</small></div>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle" style="text-align:center">关于青丹影视的常见问题</h2>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">青丹影视主要承接哪些类型的项目？</button>
+          <div class="faq-a"><p>青丹影视承接院线电影、网络剧集、人文纪录片以及品牌定制影像。团队会根据项目体量配置制片、导演与后期资源，也接受从剧本阶段开始的全案委托。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">与青丹影视合作需要经过哪些流程？</button>
+          <div class="faq-a"><p>通常分为四步：初步沟通需求、提交内容提案、确认制作方案与预算、进入执行。青丹影视会在提案阶段提供排期表与关键节点说明，方便合作方评估节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">青年导演扶持计划如何报名？</button>
+          <div class="faq-a"><p>每年三月青丹影视会在官网开放报名入口，需提交剧本大纲、导演阐述与过往作品。评审分为初审与面谈两轮，入选项目将获得开发资金与制作指导。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">青丹影视是否提供后期单独服务？</button>
+          <div class="faq-a"><p>可以。青丹影视后期中心对外承接剪辑、调色、混音与字幕制作，接收其他团队拍摄的素材，按标准流程交付并支持多轮修改。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">纪录内容的拍摄周期一般多久？</button>
+          <div class="faq-a"><p>根据题材差异，单集纪录内容通常需要四到八周的前期走访与拍摄，后期制作约六周。青丹影视会为长周期项目设置阶段性回看，确保叙事方向不偏移。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact">
+        <span class="eyebrow" style="color:#ffd9b0">CONTACT</span>
+        <h2 id="contactTitle">和青丹影视一起，把一个故事拍出来</h2>
+        <p>无论你手中是一个尚未成形的剧本，还是一项已经立项的影像计划，青丹影视都愿意坐下来听一听。我们会在三个工作日内回复每一份合作来信。</p>
+        <div class="contact-actions">
+          <a href="mailto:hello@qingdanfilms.example" class="btn btn-primary">发送合作邮件</a>
+          <button class="btn btn-ghost" id="copyBtn" style="color:#fff;border-color:rgba(255,255,255,.5)">复制联系方式</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>青丹影视</h4>
+        <p>青丹影视以电影与剧集制作为核心，覆盖内容开发、摄制管理、后期制作与发行运营，持续为观众提供真诚的华语影像作品。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于青丹</a></li>
+          <li><a href="#works">作品中心</a></li>
+          <li><a href="#services">制作服务</a></li>
+          <li><a href="#news">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>商务合作：hello@qingdanfilms.example</li>
+          <li>媒体联络：media@qingdanfilms.example</li>
+          <li>地址：杭州市西湖区文创园区 6 号楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青丹影视 · 保留所有权利</span>
+      <span>青丹影视 · 影视制作与内容发行</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"青丹影视",
+  "alternateName":"Qingdan Films & Television",
+  "description":"青丹影视专注电影与剧集内容制作、影视发行与IP孵化，提供从剧本开发到后期制作的全流程服务。",
+  "foundingDate":"2014",
+  "url":"https://www.qingdanfilms.example",
+  "email":"hello@qingdanfilms.example",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"杭州",
+    "addressRegion":"浙江",
+    "addressCountry":"CN"
+  },
+  "knowsAbout":["影视制作","内容发行","影视IP孵化","纪录内容"]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var resultHint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var catMatch = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var qMatch = q === '' || key.indexOf(q) !== -1;
+      var show = catMatch && qMatch;
+      card.classList.toggle('hidden', !show);
+      if(show) count++;
+    });
+    if(q || activeCat !== 'all'){
+      resultHint.textContent = '筛选到 ' + count + ' 部青丹影视作品';
+    } else {
+      resultHint.textContent = '共展示 ' + count + ' 部青丹影视代表作品';
+    }
+    emptyTip.classList.toggle('hidden', count !== 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? num + 1 : num - 1;
+      showToast(liked ? '已记录你对这部作品的喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制联系方式 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var text = 'hello@qingdanfilms.example';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('联系方式已复制到剪贴板');
+      }).catch(function(){
+        showToast('请手动复制：' + text);
+      });
+    } else {
+      showToast('请手动复制：' + text);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
